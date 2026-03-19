@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ej 1 Herencia Vehiculos/Ej 1 Herencia Vehiculos.vcxproj" />
+</Solution>
